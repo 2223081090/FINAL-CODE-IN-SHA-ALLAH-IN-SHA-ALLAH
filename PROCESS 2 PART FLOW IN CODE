@@ -1,0 +1,5 @@
+1-2 = Data Collection and Load
+3-32 = Data Preprocessing = Missing Value , Outlier Removing , Feature Engineering , Log Transform , Correlation , Severity Distribution , Speed Risk .....
+33-40 = Model Apply
+41-43 = Model Performance
+44-Last = Output 
