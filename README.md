@@ -8,3 +8,4 @@
 " এই ফাইল গুলো দেখে আপলোড করতে হবে ইনশাআল্লাহ  "
 ফাইল আপলোড = (2-6 Merged and LINE REDUCED FINAL.ipynb) = US A 10000.csv , processed_full_dataset.csv 
 " এই ফাইল গুলো দেখে আপলোড করতে হবে ইনশাআল্লাহ  "
+2_6_Merged_878_LINES_(COLAB) = 2_6_Merged_878_LINES_(COLAB) 
